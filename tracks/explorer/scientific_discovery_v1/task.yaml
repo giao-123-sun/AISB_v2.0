@@ -1,0 +1,11 @@
+# Task metadata for AISB v2.0 benchmark
+id: explorer/scientific_discovery_v1
+spec_version: 2.0
+title: "Novel Scientific Discovery in Molecular Dynamics"
+summary: "Discover new molecular dynamics principles from simulation data without prior knowledge of existing theories."
+tags: [scientific-discovery, molecular-dynamics, data-analysis, theory-development]
+
+# Evaluation metrics
+metrics:
+  primary: "DiscoveryNovelty"
+  extra: ["TheoreticalConsistency", "ExperimentalValidation", "PredictivePower"]

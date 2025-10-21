@@ -1,0 +1,16 @@
+# Task metadata for AISB v2.0 benchmark
+id: innovator/embodied_navigation_v1
+spec_version: 2.0
+title: "Embodied Navigation in Complex Environments"
+summary: "Improve navigation success rate over the baseline reinforcement learning agent."
+tags: [embodied-ai, reinforcement-learning, navigation]
+
+# Evaluation metrics
+metrics:
+  primary: "SuccessRate"
+  extra: ["SPL", "PathLength"]
+
+# Precomputed scores for innovator track
+scores:
+  baseline: 0.65
+  human_expert: 0.95
